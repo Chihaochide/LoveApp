@@ -1,0 +1,12 @@
+search-api:
+  api-key: "自己的APi"
+spring:
+  ai:
+    dashscope:
+      api-key: ${ALI_AI_KEY}
+      chat:
+        options:
+          model: qwen3-max-2026-01-23
+      embedding:
+        options:
+          model: text-embedding-v4
